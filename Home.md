@@ -1,26 +1,45 @@
 Welcome to the Library_Management_System wiki!
 
 Team ID: 2 
+
 Team Leader: Lalith Chandra Attaluri (Class ID: 3) 
+
 Team Members: 
+
 •	Madhu Varma Rudraraju (Class ID: 21) 
+
 •	Udaya Byreddy (Class ID: 6)
+
 Story of the Project:
+
 Most of the public library applications which we observed are lack of different privileges between admin and user. Hence admin will be the only point of contact to issue the books and renew them. The only privilege user have is to browse the books that are available for checkout. During this pandemic time as most of the people are working from home we have taught of including self-checkout privilege for users and also self-renewal. Also we are offering different set of privileges for users and admin. Users will also able to track his past activity which is lacked in many public library applications.
+
 Data:
+
 Dataset which we are using is a manually built dataset that contains information of all the books that are available in UMKC library and the dataset targets the Undergraduate and Graduate students having a diversified backgrounds. The fields in the dataset represent the main characteristics in the story. As this is not sensitive information, there is no risk in disclosing the data
 Our dataset contains 9 columns in which two of the columns will be updated during the runtime and 236 records. Please find the column names and their description below.
+
 •	booktitle: Title of the book
+
 •	author: Name of the book author
+
 •	category: Categories to which the book is related to
+
 •	desc: description of the book
+
 •	stock: number of books that are available for check out
+
 •	ISBN: ISBN value of the book which we considered as unique
+
 •	issuedTo: User to which book had been issued to. This column is initially empty and is updated once the book is checked out by any user.
+
 •	issuedDate: Date on which book is issued. This column is initially empty and is updated when the book is issued.
+
 •	returnDate: Date on which book had to be returned. This column is initially empty and is updated with date 15 days from date of issue.
 
+
 Working Screens:
+
 1.	Please find the home screen of our Library Management system below.
 ![](https://github.com/RMVarma/Library_Management_System/blob/main/Dcumentation/Working_screens/home_screen.JPG)
  
