@@ -268,5 +268,7 @@ Frontend:
 Division of Work:
 
 •	Admin Privileges and Documentation: Lalith Chandra Attaluri
+
 •	User Privileges: Udaya Byreddy
+
 •	Mongo DB Cluster, Login & Signup page: Madhu Varma Rudraraju
